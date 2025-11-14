@@ -1,21 +1,72 @@
 {% extends 'frontend/master.html' %}
+
 {% block slide %}
+    {# This block is empty, as in your example #}
 {% endblock %}
+
+
 {% block content %}
-	 <main class="container my-5">
+
+<style>
+    /* --- B&W Contact Page Styles --- */
+    .contact-card {
+        border: 2px solid #000000;
+        border-radius: 0;
+        box-shadow: none !important;
+    }
+
+    /* Style form labels to match the theme */
+    .contact-form .form-group label {
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        font-size: 0.9rem;
+    }
+
+    /* Make sure .btn-bw works at 100% width */
+    .btn-bw.btn-block {
+        width: 100%;
+        padding: 1rem 0.5rem; /* Ensure padding is consistent */
+    }
+
+    /* Style the contact info icons (remove blue) */
+    .contact-info .lead {
+        font-size: 1.1rem; /* A bit smaller than .lead */
+        color: #000000;
+    }
+    .contact-info i {
+        color: #000000 !important; /* Override all other styles */
+        width: 25px; /* Give icons consistent spacing */
+    }
+
+    /* Style the social icons (like footer) */
+    .contact-social a {
+        color: #000000;
+        font-size: 1.5rem;
+        margin-right: 1rem;
+        transition: all 0.2s ease;
+    }
+    .contact-social a:hover {
+        color: #888888;
+    }
+</style>
+
+     <main class="container my-5">
         <div class="row">
             <div class="col-md-12 text-center">
-                <h1 class="display-4">Get in Touch</h1>
+                <h1 class="page-title">Get in Touch</h1>
                 <p class="lead">We'd love to hear from you! Please fill out the form below.</p>
                 <hr class="my-4">
             </div>
         </div>
 
         <div class="row">
-            <div class="col-lg-7 col-md-12 mb-4">
-                <div class="card p-4 shadow-sm">
-                    <form method="POST" action="{{ url_for('nav.contact') }}">
+            <div class="col-lg-12 col-md-12 mb-4">
+                <div class="card p-4 contact-card contact-form">
+
+                    <form method="POST" action="{{ url_for('contact') }}">
                         {{ form.hidden_tag() }}
+
                         <div class="form-group">
                             {{ form.name.label }}
                             {{ form.name(class='form-control',placeholder='Enter your name ') }}
@@ -23,6 +74,7 @@
                                 <div class="text-danger small">{{ error }}</div>
                             {% endfor %}
                         </div>
+
                         <div class="form-group">
                             {{ form.email.label }}
                             {{ form.email(class='form-control',placeholder='Enter your email ') }}
@@ -30,56 +82,28 @@
                                 <div class="text-danger small">{{ error }}</div>
                             {% endfor %}
                         </div>
+
                         <div class="form-group">
                             {{ form.subject.label }}
                             {{ form.subject(class='form-control',placeholder='Enter your subject ') }}
                             {% for error in form.subject.errors %}
                                 <div class="text-danger small">{{ error }}</div>
                             {% endfor %}
-                        </div>  
+                        </div>
+
                         <div class="form-group">
                             {{ form.message.label }}
-                            {{ form.message(class='form-control',placeholder='Enter your messgae ') }}
+                            {{ form.message(class='form-control', rows='5', placeholder='Enter your message ') }}
                             {% for error in form.message.errors %}
                                 <div class="text-danger small">{{ error }}</div>
                             {% endfor %}
                         </div>
-                         {{ form.submit(class='btn btn-primary btn-block') }}
+
+                         {{ form.submit(class='btn btn-bw btn-block') }}
                     </form>
                 </div>
             </div>
 
-            <div class="col-lg-5 col-md-12">
-                <div class="card p-4 shadow-sm h-100">
-                    <h4 class="mb-4">Contact Information</h4>
-                    <div class="contact-info">
-                        <p class="lead">
-                            <i class="fas fa-map-marker-alt mr-3 text-primary"></i>
-                            123 Fashion Ave,<br>
-                            <span class="ml-4">New York, NY 10012, US</span>
-                        </p>
-                        <p class="lead">
-                            <i class="fas fa-phone mr-3 text-primary"></i>
-                            + 01 234 567 88
-                        </p>
-                        <p class="lead">
-                            <i class="fas fa-envelope mr-3 text-primary"></i>
-                            info@yourstore.com
-                        </p>
-                        <p class="lead">
-                            <i class="fas fa-clock mr-3 text-primary"></i>
-                            Mon - Fri, 9:00 AM - 6:00 PM
-                        </p>
-                    </div>
-                    <hr>
-                    <div class="mt-2">
-                        <h5 class="mb-3">Follow Us</h5>
-                        <a href="#" class="text-dark mr-3" style="font-size: 24px;"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="text-dark mr-3" style="font-size: 24px;"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="text-dark" style="font-size: 24px;"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-            </div>
         </div>
     </main>
 {% endblock %}

@@ -1,0 +1,322 @@
+/* --- General / Body --- */
+        body {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        /* --- Navbar --- */
+        .navbar-custom {
+            background-color: #ffffff !important;
+            border-bottom: 2px solid #000000;
+            box-shadow: none;
+        }
+
+        .navbar-custom .navbar-brand {
+            font-weight: 700;
+            color: #000000 !important;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .navbar-custom .navbar-nav .nav-link {
+            color: #000000 !important;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+
+        .navbar-custom .navbar-nav .nav-item.active .nav-link {
+            font-weight: 800;
+            /* You could add an underline here if you prefer */
+            /* text-decoration: underline; */
+        }
+
+        .navbar-custom .navbar-nav .nav-link:hover {
+            color: #555555 !important;
+        }
+
+        /* Style for the mobile menu icon */
+        .navbar-custom .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0, 0, 0, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%SVG%3E");
+        }
+
+        .navbar-custom .navbar-toggler {
+            border-color: #000000;
+        }
+
+
+        /* --- Product Card (From Shop Page) --- */
+        .product-card {
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            border-radius: 0;
+            box-shadow: none;
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .product-card:hover {
+            transform: scale(1.02);
+        }
+
+        .product-card .card-img-top {
+            border-radius: 0;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+        }
+
+        .product-card .card-body {
+            text-align: center;
+        }
+
+        .product-card .card-title a {
+            color: #000000;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .product-card .card-price {
+            color: #000000;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .product-card .card-footer {
+            background-color: #ffffff;
+            border-top: 1px solid #000000;
+            padding: 0;
+        }
+
+        /* --- B&W Button (From Shop Page) --- */
+        .btn.btn-bw {
+            background-color: #000000;
+            color: #ffffff;
+            border: none;
+            border-radius: 0;
+            width: 100%;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 1rem 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn.btn-bw:hover,
+        .btn.btn-bw:focus {
+            background-color: #ffffff;
+            color: #000000;
+            box-shadow: none;
+        }
+
+        /* Make other B&W buttons */
+        .btn.btn-bw-outline {
+            background-color: #ffffff;
+            color: #000000;
+            border: 2px solid #000000;
+            border-radius: 0;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .btn.btn-bw-outline:hover,
+        .btn.btn-bw-outline:focus {
+            background-color: #000000;
+            color: #ffffff;
+            box-shadow: none;
+        }
+
+
+        /* --- Shop Filter Sidebar (From Shop Page) --- */
+        .filter-sidebar {
+            background-color: #ffffff;
+            border: 2px solid #000000;
+            border-radius: 0;
+            box-shadow: none !important;
+        }
+
+        .filter-sidebar h4,
+        .filter-sidebar h5 {
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #000000;
+        }
+
+        .list-group {
+            border-radius: 0;
+        }
+
+        .list-group-item {
+            border: none;
+            padding: 0.5rem 0;
+            background-color: transparent;
+        }
+
+        .list-group-item a {
+            color: #000000;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .list-group-item a:hover {
+            text-decoration: underline;
+        }
+
+        .category-count {
+            font-weight: 700;
+            color: #000000;
+            font-size: 0.9rem;
+        }
+
+        .form-control {
+            border-radius: 0;
+            border: 2px solid #000000;
+        }
+
+        .form-control:focus {
+            box-shadow: none;
+            border-color: #000000;
+        }
+
+        input[type=range] {
+            accent-color: #000000;
+        }
+
+        /* --- Pagination (From Shop Page) --- */
+        .pagination .page-link {
+            color: #000000;
+            background-color: #ffffff;
+            border: 2px solid #000000;
+            border-radius: 0 !important;
+            margin: 0 2px;
+            box-shadow: none;
+        }
+
+        .pagination .page-item.active .page-link {
+            background-color: #000000;
+            color: #ffffff;
+            border-color: #000000;
+        }
+
+        .pagination .page-item.disabled .page-link {
+            color: #888888;
+            background-color: #ffffff;
+            border-color: #888888;
+        }
+
+        .pagination .page-link:hover {
+            background-color: #f0f0f0;
+            color: #000000;
+        }
+
+        /* --- About Page Styles --- */
+        .page-title,
+        .our-story h1,
+        .meet-the-team h2,
+        .our-mission h2 {
+            color: #000000;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .lead {
+            font-size: 1.2rem;
+            color: #1a1a1a;
+        }
+
+        .our-story img.img-fluid {
+            border: 2px solid #000000;
+            box-shadow: none !important;
+            object-fit: cover;
+            aspect-ratio: 4 / 3;
+        }
+
+        .team-member img.rounded-circle {
+            border: 2px solid #000000;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .team-member h4 {
+            font-weight: 700;
+            color: #000000;
+            margin-top: 1rem;
+        }
+
+        .team-member .text-muted {
+            color: #000000 !important;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid #000000;
+            opacity: 1;
+        }
+
+        /* --- Footer --- */
+        .footer-bw {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        .footer-bw .footer-brand {
+            font-weight: 700;
+            color: #ffffff !important;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 1.25rem;
+        }
+
+        .footer-bw .footer-heading {
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            color: #ffffff;
+            margin-bottom: 1rem;
+        }
+
+        .footer-bw p {
+            color: #cccccc; /* Softer white for text */
+        }
+
+        .footer-bw .footer-links a {
+            color: #cccccc;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .footer-bw .footer-links a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .footer-bw .social-links a {
+            color: #ffffff;
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            transition: all 0.2s ease;
+        }
+
+
+
+        .footer-bw .social-links a:hover {
+            color: #888888; /* Gray out on hover */
+        }
+
+        .footer-bw hr {
+            border-top: 1px solid #444444; /* Darker hr line */
+        }
+
+        .footer-bw .copyright {
+            color: #cccccc;
+            font-size: 0.9rem;
+        }

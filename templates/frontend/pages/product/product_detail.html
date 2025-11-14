@@ -1,102 +1,83 @@
 {% extends 'frontend/master.html'%}
 
 {% block slide %}
-
+    {# This block is empty, as in your example #}
 {% endblock %}
+
 
 {% block content %}
-	<main class="container my-5">
+    <main class="container my-5">
         <div class="row">
+
             <div class="col-md-6">
-                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" id="mainProductImage" class="img-fluid rounded product-main-image" alt="Main Product Image">
+                <img src="https://placehold.co/600x600/000000/FFFFFF?text=Tee" id="mainProductImage" class="img-fluid rounded product-main-image" alt="Classic Black Tee">
+
                 <div class="row mt-3 product-thumbnails">
                     <div class="col-3">
-                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200" class="img-fluid rounded thumbnail-image active" alt="Thumbnail 1">
+                        <img src="https://placehold.co/200x200/000000/FFFFFF?text=Tee"
+                             data-src="https://placehold.co/600x600/000000/FFFFFF?text=Tee"
+                             class="img-fluid rounded thumbnail-image active" alt="Thumbnail 1: Black Tee">
                     </div>
                     <div class="col-3">
-                        <img src="https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=200" class="img-fluid rounded thumbnail-image" alt="Thumbnail 2">
+                        <img src="https://placehold.co/200x200/222222/FFFFFF?text=Fabric"
+                             data-src="https://placehold.co/600x600/222222/FFFFFF?text=Fabric"
+                             class="img-fluid rounded thumbnail-image" alt="Thumbnail 2: Fabric Close-up">
                     </div>
                     <div class="col-3">
-                         <img src="https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=200" class="img-fluid rounded thumbnail-image" alt="Thumbnail 3">
+                         <img src="https://placehold.co/200x200/FFFFFF/000000?text=Tee"
+                              data-src="https://placehold.co/600x600/FFFFFF/000000?text=Tee"
+                              class="img-fluid rounded thumbnail-image" alt="Thumbnail 3: White Tee">
                     </div>
                     <div class="col-3">
-                        <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=200" class="img-fluid rounded thumbnail-image" alt="Thumbnail 4">
+                        <img src="https://placehold.co/200x200/cccccc/000000?text=Tee"
+                             data-src="https://placehold.co/600x600/cccccc/000000?text=Tee"
+                             class="img-fluid rounded thumbnail-image" alt="Thumbnail 4: Gray Tee">
                     </div>
                 </div>
             </div>
 
             <div class="col-md-6">
-                <h1 class="product-title">Classic Runner</h1>
-                <p class="text-muted">Category: Running Shoes</p>
-                <h2 class="product-price">$89.99</h2>
-                <p class="lead product-description">A stylish and comfortable running shoe designed for both performance and everyday wear. Features a lightweight mesh upper for breathability and a cushioned sole for maximum support.</p>
+                <h1 class="product-title">Classic Black Tee</h1>
+                <p class="text-muted">Category: Plain Tees</p>
+                <h2 class="product-price">$24.99</h2>
+                <p class="lead product-description">The perfect t-shirt. Made from 100% heavyweight cotton for a structured, modern fit. Breathable, durable, and timeless.</p>
 
                 <hr>
 
-                <div class="form-group">
-                    <label for="quantity">Quantity:</label>
-                    <input type="number" class="form-control quantity-input" id="quantity" value="1" min="1" max="10">
+                <div class="form-row align-items-center">
+                    <div class="col-auto">
+                        <label for="quantity" class="sr-only">Quantity:</label>
+                        <input type="number" class="form-control quantity-input" id="quantity" value="1" min="1" max="10">
+                    </div>
+                    <div class="col">
+                         <a href="#" class="btn btn-bw btn-lg btn-block">
+                            <i class="fas fa-shopping-cart mr-2"></i> Add to Cart
+                        </a>
+                    </div>
                 </div>
 
-                <a href="#" class="btn btn-primary btn-lg btn-block mt-3">
-                    <i class="fas fa-shopping-cart mr-2"></i> Add to Cart
-                </a>
-
                 <hr>
 
-                <p><strong>SKU:</strong> SS-45678</p>
-                <p><strong>Tags:</strong> Running, Sport, Modern</p>
+                <p><strong>SKU:</strong> TEE-BLK-001</p>
+                <p><strong>Tags:</strong> T-Shirt, Black, Minimalist, Apparel</p>
             </div>
         </div>
-
-        <section class="related-products mt-5">
-            <hr class="my-5">
-            <h2 class="text-center mb-4">You Might Also Like</h2>
-            <div class="row">
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="card h-100 product-card">
-                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500" class="card-img-top" alt="Related Product">
-                        <div class="card-body">
-                            <h5 class="card-title">Street Casual</h5>
-                            <h6 class="card-price">$75.00</h6>
-                        </div>
-                        <div class="card-footer"><a href="#" class="btn btn-primary btn-block">View Details</a></div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="card h-100 product-card">
-                        <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=500" class="card-img-top" alt="Related Product">
-                        <div class="card-body">
-                            <h5 class="card-title">Modern Urban</h5>
-                            <h6 class="card-price">$110.00</h6>
-                        </div>
-                        <div class="card-footer"><a href="#" class="btn btn-primary btn-block">View Details</a></div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="card h-100 product-card">
-                        <img src="https://images.unsplash.com/photo-1579338559194-a162d19bf842?w=500" class="card-img-top" alt="Related Product">
-                        <div class="card-body">
-                            <h5 class="card-title">High-Top Pro</h5>
-                            <h6 class="card-price">$95.00</h6>
-                        </div>
-                        <div class="card-footer"><a href="#" class="btn btn-primary btn-block">View Details</a></div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="card h-100 product-card">
-                        <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=500" class="card-img-top" alt="Related Product">
-                        <div class="card-body">
-                            <h5 class="card-title">Feather Lite</h5>
-                            <h6 class="card-price">$99.99</h6>
-                        </div>
-                        <div class="card-footer"><a href="#" class="btn btn-primary btn-block">View Details</a></div>
-                    </div>
-                </div>
-            </div>
-        </section>
     </main>
+
+    <script>
+        $(document).ready(function(){
+            $('.thumbnail-image').on('click', function(){
+                // Get the high-res image source from the 'data-src' attribute
+                var newImageSrc = $(this).data('src');
+
+                // Set the 'src' of the main image
+                $('#mainProductImage').attr('src', newImageSrc);
+
+                // Update the 'active' class
+                $('.thumbnail-image').removeClass('active');
+                $(this).addClass('active');
+            });
+        });
+    </script>
+
 {% endblock %}
-
-
-
